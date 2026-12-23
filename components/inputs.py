@@ -85,7 +85,7 @@ def render_profile_form() -> dict | None:
         submitted = st.form_submit_button(
             "Check my wellbeing score  →",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     if not submitted:

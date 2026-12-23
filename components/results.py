@@ -82,7 +82,7 @@ def render_results(res: dict | None) -> None:
         else:
             st.markdown("#### What influenced this result?")
             st.caption("Green bars are helping your score. Red bars are pulling it down.")
-            st.altair_chart(build_impact_chart(exp), use_container_width=True)
+            st.altair_chart(build_impact_chart(exp), width="stretch")
             st.markdown("#### Factor notes")
             for item in exp:
                 edge = GOOD if item["Effect"] == "Raises score" else BAD
