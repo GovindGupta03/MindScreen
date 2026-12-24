@@ -244,19 +244,19 @@ MindScreen/
 
 ### Module Description
 
-| File                        | Responsibility                                               |
-|---------------------------  |--- ----------------------------------------------------      |
-| `app.py`                    | Main Streamlit application and workflow                      |
-| `models/`                   | Stores the trained machine learning model                    |
-| `utils/config.py`           | Configuration, constants, and input options                  |
-| `utils/model.py`            | Model loading and prediction                                 |
-| `utils/explainability.py`   | SHAP-based model interpretation                              |
-| `utils/recommendations.py`  | Personalized recommendations and what-if analysis            |
-| `utils/calculations.py`     |  Supporting calculations                                     |
-| `components/styles.py`      | Application styling                                          |
-| `components/inputs.py`      | User input components                                        |
-| `components/charts.py`      | Data visualizations                                          |
-| `components/results.py`     | Prediction results and insights                              |
+| File | Responsibility |
+|---|---|
+| `app.py` | Main Streamlit application and workflow |
+| `models/` | Stores the trained machine learning model |
+| `utils/config.py` | Configuration, constants, and input options |
+| `utils/model.py` | Model loading and prediction |
+| `utils/explainability.py` | SHAP-based model interpretation |
+| `utils/recommendations.py` | Personalized recommendations and what-if analysis |
+| `utils/calculations.py` | Supporting calculations |
+| `components/styles.py` | Application styling |
+| `components/inputs.py` | User input components |
+| `components/charts.py` | Data visualizations |
+| `components/results.py` | Prediction results and insights |
 | `Mental_Health_Score.ipynb` | Data analysis, preprocessing, model training, and evaluation |
 
 ## 🚀 Getting Started
